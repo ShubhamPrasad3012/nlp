@@ -37,3 +37,5 @@ print(classification_report(y_test, y_pred))
  
 joblib.dump(rf, "../models/rf_model.pkl")
 print("Model saved!")
+
+print(df['bias'].value_counts())

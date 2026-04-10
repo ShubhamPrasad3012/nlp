@@ -2,7 +2,11 @@ import pandas as pd
 import random
 
 def detect_bias(review):
-    strong_words = ["worst", "best", "amazing", "terrible", "awful", "perfect"]
+    strong_words = ["worst", "best", "amazing", "terrible", "awful", "perfect",
+    "horrible", "brilliant", "masterpiece", "disaster", "garbage",
+    "outstanding", "dreadful", "flawless", "pathetic", "phenomenal",
+    "atrocious", "superb", "abysmal", "magnificent", "unwatchable",
+    "breathtaking", "appalling", "sensational", "ridiculous", "epic"]
     for word in strong_words:
         if word in review.lower():
             return 1    
